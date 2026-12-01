@@ -1194,6 +1194,7 @@ css_prefix: true
 inject:
   head:
     # - <link rel="stylesheet" href="/xxx.css">
+    - <link rel="stylesheet" href="/css/shenlun-card.css">
   bottom:
     # - <script src="xxxx"></script>
 

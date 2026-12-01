@@ -5,31 +5,6 @@ updated:
 tags: ["申论","人民日报晨读","新质生产力","素材积累"]
 categories: "申论"
 ---
-<style>
-.rb{--ink:#1b1b1b;--red:#a8271f;--blue:#1a4fd6;--rule:#cfcfcf;max-width:100%;color:var(--ink);background:#fff;border:1px solid rgba(0,0,0,.07);border-radius:4px;padding:34px 40px 40px;box-shadow:0 2px 22px rgba(0,0,0,.16);font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Noto Sans SC",system-ui,sans-serif;font-feature-settings:"palt"}
-.rb,.rb *{box-sizing:border-box}
-.rb-src{font-size:12.5px;color:#8f8f8f;letter-spacing:.4px;margin:0 0 20px;padding-bottom:9px;border-bottom:1px solid #ededed}
-.rb-sheet{position:relative}
-.rb-sheet::after{content:"";position:absolute;top:2px;bottom:2px;right:203px;border-left:1px dashed #b8b8b8}
-.rb-pair{display:grid;grid-template-columns:minmax(0,1fr) 192px;column-gap:22px;align-items:start;margin:0 0 20px}
-.rb-p{font-size:16.5px;line-height:2.02;text-align:justify;margin:0;letter-spacing:.15px}
-.rb-num{font-weight:600;margin-right:1px}
-.rb-note{font-size:12.5px;line-height:1.78;color:var(--red);text-align:justify}
-.rb-note p{margin:0 0 1px;padding:0}
-.rb-note b{font-weight:700}
-.rb-nh{font-weight:700;margin-bottom:3px!important}
-.rb-sec{padding-right:214px;margin:0 0 24px}
-.rb h2.rb-h2{font-size:21px;font-weight:700;text-align:center;letter-spacing:1.5px;margin:36px 0 18px;padding:0;color:#111;border:0;background:none}
-.rb h2.rb-h2::before,.rb h2.rb-h2::after{display:none!important;content:none!important}
-.rb h3.rb-h3{font-size:16.5px;font-weight:700;margin:22px 0 10px;padding:0;color:#111;border:0}
-.rb h3.rb-h3::before,.rb h3.rb-h3::after{display:none!important;content:none!important}
-.rb-li{font-size:16px;line-height:1.98;text-align:justify;margin:0 0 10px;padding-left:1.55em;text-indent:-1.55em}
-.rb-q{font-size:16px;line-height:1.98;text-align:justify;margin:0 0 9px}
-.rb-use{font-size:15.5px;line-height:1.9;color:var(--blue);margin:8px 0 20px}
-.rb-sub{font-size:16.5px;font-weight:700;margin:0 0 12px}
-.rb-badge{display:inline-block;font-size:11px;letter-spacing:1px;color:#8a6d3b;background:#fdf6e6;border:1px solid #f0e2c4;border-radius:3px;padding:1px 7px;margin-left:8px;vertical-align:2px;font-weight:400}
-@media(max-width:768px){.rb-sheet::after{display:none}.rb-pair{grid-template-columns:1fr;row-gap:10px;margin-bottom:24px}.rb-note{border-left:2px solid #e6b8b4;padding-left:11px}.rb-sec{padding-right:0!important}.rb{padding:24px 18px 28px}.rb-p{font-size:16px;line-height:1.95}}
-</style>
 <div class="rb">
 <p class="rb-src">《人民日报》2026 年 11 月 30 日 · 第 05 版 · 何兵兵</p>
 <div class="rb-sheet">
