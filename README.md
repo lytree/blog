@@ -14,19 +14,19 @@
 
 - 独立页面放在 `source/` 下，例如 `source/about/index.md`、`source/music/index.md`。
 
-## 申论晨读双栏模板
+## 双栏对照版式模板
 
-`scaffolds/chenbao.md` 是《人民日报》晨读拆解类的版式模板：白纸底板，正文在左、红色解读贴右，一条竖虚线贯通全篇，后接拆解报告、金句积累、仿写范文、每日积累四段。
+`scaffolds/chenbao.md` 只提供布局，不含内容结构：白纸底板，左边正文、右边旁注，中间一条竖虚线贯通全篇。模板不预设章节、不带解读字段，写几段、分几节、要不要旁注都由自己决定。
 
 ```bash
-hexo new chenbao "晨读｜文章标题"   # 生成后把文件名改成拼音 slug
+hexo new chenbao "标题"   # 生成后把文件名改成拼音 slug
 ```
 
-也可直接复制该文件到 `source/_posts/年/月/日/`。模板顶部注释写明了填写规则，其中三条最容易踩：
+也可直接复制该文件到 `source/_posts/年/月/日/`。顶部注释列出了全部可用类名（`.rb-pair` 双栏、`.rb-note` 旁注、`.rb-sec` 通栏、`.rb-h2`/`.rb-h3` 标题、`.rb-li` 列表、`.rb-q` 引文等）和三条硬规则：
 
 - 二级、三级标题必须手写 `id`，纯 HTML 标题 Hexo 不会自动生成锚点，否则目录点了没反应
-- 字数角标只能放在 `.rb-sub` 里，放进 `h2` 会混进目录文字
-- 全篇只有一个 `.rb-sheet`，靠 `.rb-sec` 的 `padding-right` 让开右栏，不要提前闭合
+- 角标 `.rb-badge` 只能放在 `.rb-sub` 里，放进 `h2` 会混进目录文字
+- 全篇只有一个 `.rb-sheet`，通栏内容用 `.rb-sec` 让开右栏，不要提前闭合
 
 参考成品：[晨读｜知己、知位与知合](https://blog.lytree.top/post/2026-12-01-zhi-ji-zhi-wei-zhi-he.html)。
 
