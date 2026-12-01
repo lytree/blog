@@ -8,12 +8,7 @@ categories: "申论"
 <style>
 .rb{--ink:#1b1b1b;--red:#a8271f;--blue:#1a4fd6;--rule:#cfcfcf;max-width:100%;color:var(--ink);background:#fff;border:1px solid rgba(0,0,0,.07);border-radius:4px;padding:34px 40px 40px;box-shadow:0 2px 22px rgba(0,0,0,.16);font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Noto Sans SC",system-ui,sans-serif;font-feature-settings:"palt"}
 .rb,.rb *{box-sizing:border-box}
-.rb-mast{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;padding-bottom:9px;border-bottom:2px solid #c2141a;margin:0 0 22px}
-.rb-logo{font-family:"Songti SC","SimSun",serif;font-weight:700;font-size:29px;color:#c2141a;letter-spacing:1px;line-height:1}
-.rb-logo span{display:block;font-family:Georgia,serif;font-size:9px;letter-spacing:3.2px;font-weight:400;color:#c2141a;margin-top:5px;opacity:.85}
-.rb-meta{font-size:12px;color:#6b6b6b;text-align:right;line-height:1.75;padding-bottom:2px}
-.rb-title{font-size:25px;font-weight:700;text-align:center;letter-spacing:2.5px;margin:0 0 8px;color:#111}
-.rb-lead{text-align:center;font-size:12px;color:#8a8a8a;letter-spacing:1px;margin:0 0 26px}
+.rb-src{font-size:12.5px;color:#8f8f8f;letter-spacing:.4px;margin:0 0 20px;padding-bottom:9px;border-bottom:1px solid #ededed}
 .rb-sheet{position:relative}
 .rb-sheet::after{content:"";position:absolute;top:2px;bottom:2px;right:203px;border-left:1px dashed #b8b8b8}
 .rb-pair{display:grid;grid-template-columns:minmax(0,1fr) 192px;column-gap:22px;align-items:start;margin:0 0 20px}
@@ -33,15 +28,10 @@ categories: "申论"
 .rb-use{font-size:15.5px;line-height:1.9;color:var(--blue);margin:8px 0 20px}
 .rb-sub{font-size:16.5px;font-weight:700;margin:0 0 12px}
 .rb-badge{display:inline-block;font-size:11px;letter-spacing:1px;color:#8a6d3b;background:#fdf6e6;border:1px solid #f0e2c4;border-radius:3px;padding:1px 7px;margin-left:8px;vertical-align:2px;font-weight:400}
-@media(max-width:768px){.rb-sheet::after{display:none}.rb-pair{grid-template-columns:1fr;row-gap:10px;margin-bottom:24px}.rb-note{border-left:2px solid #e6b8b4;padding-left:11px}.rb-sec{padding-right:0!important}.rb{padding:26px 20px 30px}.rb-title{font-size:20px;letter-spacing:1px}.rb-mast{gap:8px}.rb-p{font-size:16px;line-height:1.95}}
+@media(max-width:768px){.rb-sheet::after{display:none}.rb-pair{grid-template-columns:1fr;row-gap:10px;margin-bottom:24px}.rb-note{border-left:2px solid #e6b8b4;padding-left:11px}.rb-sec{padding-right:0!important}.rb{padding:24px 18px 28px}.rb-p{font-size:16px;line-height:1.95}}
 </style>
 <div class="rb">
-<div class="rb-mast">
-<div class="rb-logo">人民日报<span>RENMIN RIBAO</span></div>
-<div class="rb-meta">2026 年 11 月 30 日 · 第 05 版<br>作者 何兵兵</div>
-</div>
-<div class="rb-title">知己、知位与知合</div>
-<div class="rb-lead">晨读拆解 · 新质生产力与地方产业发展</div>
+<p class="rb-src">《人民日报》2026 年 11 月 30 日 · 第 05 版 · 何兵兵</p>
 <div class="rb-sheet">
 <div class="rb-pair">
 <p class="rb-p"><span class="rb-num">①</span>“我现在对发展新质生产力，包括对现在的几大领先产业，最担心的还是无序发展，一哄而起，最后一哄而散，那样更挫伤积极性。”</p>
