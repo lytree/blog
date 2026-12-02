@@ -8,13 +8,13 @@ categories:
 ---
 <!--
 ==================================================================
-双栏对照版式模板（scaffolds/chenbao.md）—— 只提供布局
+申论 · 双栏对照版式模板（scaffolds/shenlun.md）—— 只提供布局
 ==================================================================
 本模板不含内容结构：不预设章节、不带解读字段、不规定写几段。
 写什么、分几节、要不要旁注，全部由你决定。
 
 样式不在文章里
-  全部来自 source/css/shenlun-card.css，由 _config.butterfly.yml 的
+  全部来自 source/css/shenlun.css，由 _config.butterfly.yml 的
   inject.head 全局注入，所以模板里一行 CSS 都不写。
     .rb                       浅色变量（纸面、墨色、红蓝、虚线）
     [data-theme='dark'] .rb   深色变量，只覆盖颜色，不动尺寸
@@ -22,8 +22,11 @@ categories:
   正文、旁注、虚线、角标全部自动适配，不用准备两份内容。
   要改版式或配色，改那一个文件，所有用本模板的文章一起生效。
 
+站点另有一套 chengyu 模板（scaffolds/chengyu.md，词条卡片，类名 .cx-*），
+  对应 source/css/chengyu.css。两套互不干扰，一篇只用其中一套。
+
 生成方式
-  hexo new chenbao "标题"        ← 生成后把文件名改成拼音 slug
+  hexo new shenlun "标题"        ← 生成后把文件名改成拼音 slug
   或复制本文件到 source/_posts/年/月/日/拼音slug.md
 
 骨架

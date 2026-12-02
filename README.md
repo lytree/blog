@@ -14,23 +14,35 @@
 
 - 独立页面放在 `source/` 下，例如 `source/about/index.md`、`source/music/index.md`。
 
-## 双栏对照版式模板
+## 两套排版模板
 
-`scaffolds/chenbao.md` 只提供布局，不含内容结构：纸面卡片，左边正文、右边旁注，中间一条竖虚线贯通全篇。模板不预设章节、不带解读字段，写几段、分几节、要不要旁注都由自己决定。
+站点有两套互不干扰的版式，各自一份样式表、一个 scaffold，**同一篇文章只用其中一套**。
 
-样式不写在文章里，全部来自 `source/css/shenlun-card.css`，由 `_config.butterfly.yml` 的 `inject.head` 全局注入。浅色变量定义在 `.rb`，深色变量定义在 `[data-theme='dark'] .rb`，两套只差颜色值、共用尺寸，主题切深浅色时自动换色，不用准备两份内容。要改版式或配色，改这一个文件即可，所有用到 `.rb-*` 的文章一起生效。
+| 模板 | scaffold | 样式表 | 类名前缀 | 版式 |
+| --- | --- | --- | --- | --- |
+| `shenlun` | `scaffolds/shenlun.md` | `source/css/shenlun.css` | `.rb-*` | 纸面卡片，左正文、右旁注，中间一条竖虚线贯通全篇 |
+| `chengyu` | `scaffolds/chengyu.md` | `source/css/chengyu.css` | `.cx-*` | 顶部标题区，左原句、右词条旁注，词条之间虚线分隔 |
+
+两个 scaffold 都只提供布局，不含内容结构：不预设章节、不带固定字段，写几段、分几节、要不要旁注都由自己决定。
+
+样式不写在文章里，由 `_config.butterfly.yml` 的 `inject.head` 全局注入（`/css/shenlun.css`、`/css/chengyu.css` 各一行）。浅色变量定义在 `.rb` / `.cx`，深色变量定义在 `[data-theme='dark'] .rb` / `[data-theme='dark'] .cx`，两套只差颜色值、共用尺寸，主题切深浅色时自动换色，不用准备两份内容。要改版式或配色，改对应那一个文件，该类文章一起生效。
 
 ```bash
-hexo new chenbao "标题"   # 生成后把文件名改成拼音 slug
+hexo new shenlun "标题"   # 双栏对照卡片
+hexo new chengyu "标题"   # 成语词条卡片
 ```
 
-也可直接复制该文件到 `source/_posts/年/月/日/`。顶部注释列出了全部可用类名（`.rb-pair` 双栏、`.rb-note` 旁注、`.rb-sec` 通栏、`.rb-h2`/`.rb-h3` 标题、`.rb-li` 列表、`.rb-q` 引文等）和三条硬规则：
+也可直接复制 scaffold 到 `source/_posts/年/月/日/`，生成后把文件名改成拼音 slug。两个文件顶部注释列出了全部可用类名和硬规则，共同的一条是：**二级、三级标题必须手写 `id`**，纯 HTML 标题 Hexo 不会自动生成锚点，否则右侧目录点了没反应。
 
-- 二级、三级标题必须手写 `id`，纯 HTML 标题 Hexo 不会自动生成锚点，否则目录点了没反应
-- 角标 `.rb-badge` 只能放在 `.rb-sub` 里，放进 `h2` 会混进目录文字
-- 全篇只有一个 `.rb-sheet`，通栏内容用 `.rb-sec` 让开右栏，不要提前闭合
+各自的额外约束：
 
-参考成品：[晨读｜知己、知位与知合](https://blog.lytree.top/post/2026-12-01-zhi-ji-zhi-wei-zhi-he.html)。
+- `shenlun`：角标 `.rb-badge` 只能放在 `.rb-sub` 里，放进 `h2` 会混进目录文字；全篇只有一个 `.rb-sheet`，通栏内容用 `.rb-sec` 让开右栏，不要提前闭合
+- `chengyu`：词条字段统一用 `<b>标签：</b>` 开头，右栏靠这个节奏对齐；词条之间靠 `.cx-ent + .cx-ent` 自动加虚线，不要手写 `<hr>`
+
+参考成品：
+
+- [晨读｜知己、知位与知合](https://blog.lytree.top/post/2026-12-01-zhi-ji-zhi-wei-zhi-he.html) —— `shenlun`
+- [逻辑成语｜21 条晨读原句与 32 个高频词条](https://blog.lytree.top/post/2026-12-01-luoji-chengyu-1130.html) —— `chengyu`
 
 ## 功能特性
 
