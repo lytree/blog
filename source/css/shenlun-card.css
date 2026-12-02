@@ -5,8 +5,8 @@
   --cx-accent: #49b1f5;
   --cx-soft: rgba(73, 177, 245, .10);
   --cx-line: rgba(136, 148, 160, .24);
-  --cx-mute: #828b95;
-  --cx-faint: #98a0a9;
+  --cx-mute: #6f7883;
+  --cx-faint: #858e98;
   max-width: 100%;
   color: var(--font-color, #4c4948);
   font-family: inherit;
@@ -20,8 +20,8 @@
   --cx-accent: #5ec1f8;
   --cx-soft: rgba(94, 193, 248, .12);
   --cx-line: rgba(255, 255, 255, .16);
-  --cx-mute: #9aa3ad;
-  --cx-faint: #8d959e;
+  --cx-mute: #a3acb6;
+  --cx-faint: #949da7;
 }
 
 /* 头部 */
