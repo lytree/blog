@@ -3,7 +3,7 @@ title: 逻辑成语｜21 条晨读原句与 32 个高频词条
 date: 2026-12-01 21:10:00
 updated:
 tags: ["申论","逻辑成语","成语辨析","素材积累"]
-categories: "申论"
+categories: "逻辑成语"
 ---
 <div class="cx">
 <div class="cx-head">
