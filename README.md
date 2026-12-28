@@ -44,6 +44,25 @@ hexo new chengyu "标题"   # 成语词条卡片
 - [晨读｜知己、知位与知合](https://blog.lytree.top/post/2026-12-01-zhi-ji-zhi-wei-zhi-he.html) —— `shenlun`
 - [逻辑成语｜21 条晨读原句与 32 个高频词条](https://blog.lytree.top/post/2026-12-01-luoji-chengyu-1130.html) —— `chengyu`
 
+## 人民日报电子报抓取脚本
+
+`scripts/fetch-rmrb.js` 为零第三方依赖的 Node.js（>= 18）脚本，按日期抓取《人民日报》电子报版面目录与文章正文（自动跳过“本版责编”条目），输出 Markdown 和 JSON 素材（默认写入 `output/rmrb/<日期>/`，已加入 `.gitignore`，不会进入 Hexo 文章目录）。
+
+```bash
+# 抓取指定日期第 05 版全部正文
+npm run fetch:rmrb -- 2026-12-03 --pages 05
+
+# 不指定日期默认抓最新一期；只看目录不抓正文
+npm run fetch:rmrb -- --list --keyword 人民时评
+
+# 旧版路径（2024-12-01 之前）同样支持，可同时下载版面 PDF
+npm run fetch:rmrb -- 2024-11-30 -p 05,09 --pdf
+```
+
+常用参数：`--pages 05,09`（版面筛选）、`--keyword <词>`（标题过滤）、`--list`（只列目录）、`-o <目录>`（修改输出目录）、`-c <并发数>`（默认 3）、`--pdf`（下载版面 PDF）。完整说明运行 `npm run fetch:rmrb -- --help`。
+
+> 原文版权归人民日报社所有，仅限个人阅读与学习研究使用，请勿直接全文转载发布或用于商业用途。
+
 ## 功能特性
 
 - 首页、标签、分类、归档、关于五个导航入口
