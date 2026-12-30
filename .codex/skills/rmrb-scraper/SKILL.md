@@ -5,7 +5,7 @@ description: 抓取并解析人民日报电子报的版面目录、文章正文�
 
 # 人民日报电子报抓取与解析
 
-脚本与技能都在 ly-tree 的 `blog` 子仓库中（本技能位于 `blog/.trae/skills/rmrb-scraper/SKILL.md`）。使用仓库已有的零依赖脚本 `blog/scripts/fetch-rmrb.js`（在 `blog/` 内为 `scripts/fetch-rmrb.js`；Node.js >= 18，CommonJS，仅用内置 `fetch` / `fs` / `path`），不要重复编写同功能爬虫。文档依据为 `blog/README.md` 的「人民日报电子报抓取脚本」与「两套排版模板」章节。在其它工作区使用本技能时，先切到或定位 ly-tree 的 `blog` 子仓库，再按下面路径执行。
+脚本与技能都在 ly-tree 的 `blog` 子仓库中（本技能位于 `blog/.codex/skills/rmrb-scraper/SKILL.md`）。使用仓库已有的零依赖脚本 `blog/scripts/fetch-rmrb.js`（在 `blog/` 内为 `scripts/fetch-rmrb.js`；Node.js >= 18，CommonJS，仅用内置 `fetch` / `fs` / `path`），不要重复编写同功能爬虫。文档依据为 `blog/README.md` 的「人民日报电子报抓取脚本」与「两套排版模板」章节。在其它工作区使用本技能时，先切到或定位 ly-tree 的 `blog` 子仓库，再按下面路径执行。
 
 ## 路径约定
 
