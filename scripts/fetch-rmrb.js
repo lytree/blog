@@ -1,4 +1,3 @@
-#!/usr/bin/env node
 'use strict';
 
 /**
@@ -571,7 +570,11 @@ async function main() {
   }
 }
 
-main().catch((err) => {
-  console.error(`抓取失败：${err.message}`);
-  process.exitCode = 1;
-});
+// Hexo 会把 scripts/ 下所有 .js 作为插件加载（并注入 hexo 参数），
+// 仅在命令行直接运行时触发抓取，避免 hexo generate 时误执行。
+if (typeof hexo === 'undefined') {
+  main().catch((err) => {
+    console.error(`抓取失败：${err.message}`);
+    process.exitCode = 1;
+  });
+}
